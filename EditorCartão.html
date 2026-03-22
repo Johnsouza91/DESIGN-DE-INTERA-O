@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor Cartão</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1>Portfólio de Interface Web</h1>
+  </header>
+  <nav>
+    <ul>
+        <li>
+            <a href="index.html">Início </a>
+        </li>
+        <li>
+             <a href="EditorCartão.html">Editor de Cartões</a>
+        </li>
+        <li>
+            <a href="trabalho2.html">Trabalho 2</a>
+        </li>
+        <li>
+            <a href="trabalho3.html">Trabalho 3</a>
+        </li>
+    </ul>
+  </nav>
+
+<main>
+
+  <h2>Editor de Cartões Comemorativos</h2>
+  <p>Personalize seu cartão em tempo real.</p>
+
+  <div class="container">
+
+    <div class="formulario">
+
+      <label>Texto:</label>
+      <input type="text" id="texto" value="Feliz Aniversário">
+
+      <label>Cor de fundo:</label>
+      <label><input type="radio" name="corFundo" value="white"> Branco</label>
+      <label><input type="radio" name="corFundo" value="green"> Verde</label>
+      <label><input type="radio" name="corFundo" value="violet"> Violeta</label>
+      <label><input type="radio" name="corFundo" value="red" checked> Vermelho</label>
+
+      <label>Cor do texto:</label>
+      <div class="opcoes">
+      <label><input type="radio" name="corTexto" value="black"> Preto</label>
+      <label><input type="radio" name="corTexto" value="blue"> Azul</label>
+      <label><input type="radio" name="corTexto" value="red"> Vermelho</label>
+      </div>
+
+      <label>Tamanho da fonte:</label>
+      <input type="range" min="10" max="50" id="fontSizeButton">
+
+      <label for = "imagem">Escolher imagem:</label>
+      <select id="imagem">
+        <option value="">Sem imagem</option>
+        <option value="img/Aniversario.jpg">Feliz Aniversário</option>
+        <option value="img/Natal.png">Feliz Natal</option>
+        <option value="img/Pascoa.png">Feliz Páscoa</option>
+      </select>
+
+    </div>
+
+    <div class="preview">
+      <div class="cartao" id="cartao">
+        <h3 id="textoCartao">Feliz Aniversário</h3>
+      </div>
+    </div>
+
+  </div>
+<script src="script.js"></script>
+  
+<footer>
+  <p>© 2026 - John Lennon da Silva Souza</p>
+</footer>
+</main>

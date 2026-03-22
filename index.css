@@ -1,0 +1,139 @@
+
+body {
+  font-family: Arial, sans-serif; 
+  margin: 0; 
+  padding: 0;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+}
+
+main {
+  text-align: center;
+}
+
+header {
+  background: #cfcbce;
+  color: black; 
+  text-align: center;
+  padding: 10px; 
+}
+
+nav ul {
+  text-align: center;
+  display: flex; 
+  list-style: none; 
+  background: #cfcbce;
+  margin: 0; 
+  padding: 10px; 
+  justify-content: center; 
+  gap: 20px; 
+}
+
+
+nav a {
+  color: black; 
+  text-decoration: none;
+  text-align: center; 
+}
+
+img {
+  width: 200px; 
+  height: auto;
+}
+
+/* pagina de cartão*/
+
+.container {
+  display: flex; 
+  gap: 50px; 
+  padding: 30px; 
+  justify-content: center; 
+  align-items: flex-start;
+  flex-wrap: wrap; 
+  text-align: left;
+}
+
+.formulario {
+  display: flex; 
+  flex-direction: column; 
+  gap: 15px; 
+  width: 280px; 
+
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  
+}
+
+.formulario label {
+  font-weight:bold;
+}
+
+
+.formulario input[type="radio"] {
+  margin-right: 15px; 
+}
+
+.opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.opcoes label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+input[type="text"] {
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #bd0404; 
+}
+
+
+.preview {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+.cartao {
+  width: 320px;
+  height: 200px;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+
+  color: white;
+  background: linear-gradient(135deg, #ff4e50, #fc913a);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+input[type="text"],
+select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #ff4e50;
+}
+
+footer {
+  background: #cfcbce; 
+  color: black; 
+  text-align: center; 
+  padding: 10px; 
+}
